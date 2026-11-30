@@ -13,8 +13,10 @@ and individuals who make commercial products with it, need a paid license: **$19
 the developers of one company** (one legal entity). Both licenses have no time limit and include one year of updates,
 and there is no fee for the copies of the applications you make with them.
 
-Online purchase is being set up; until then, or if you are not sure which license applies to you, please ask in the
-[tkribbon group](https://groups.google.com/g/tkribbon).
+Refunds: if tkribbon does not work for you, you can get a refund within 30 days of purchase.
+
+Online purchase is being set up; until then, or if you are not sure which license applies to you, contact the author
+through the [tkribbon group](https://groups.google.com/g/tkribbon).
 
 ## New in 0.4.0
 
