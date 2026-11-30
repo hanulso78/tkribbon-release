@@ -8,11 +8,24 @@ holds the releases: the libraries, Tcl/Tk runtimes with tkribbon inside, the Pyt
 
 ## License
 
-tkribbon is **free for personal use**. Companies and other organizations, and individuals who make commercial
-products with it, need a paid license. There is no time limit: everything here works for as long as you use it.
+tkribbon is **free for personal use**. Companies and other organizations, even for applications used only internally,
+and individuals who make commercial products with it, need a paid license: **$199 per developer**, or **$990 for all
+the developers of one company** (one legal entity). Both licenses have no time limit and include one year of updates,
+and there is no fee for the copies of the applications you make with them.
 
-For a commercial license, or if you are not sure which one applies to you, please ask in the
+Online purchase is being set up; until then, or if you are not sure which license applies to you, please ask in the
 [tkribbon group](https://groups.google.com/g/tkribbon).
+
+## New in 0.4.0
+
+- **Seven dashboard widgets**: calendar heat maps (`rtk::calheatmap`), bar lists (`rtk::barlist`), category bars
+  (`rtk::categorybar`), Sankey diagrams (`rtk::sankey`), status trackers (`rtk::tracker`), waffle charts
+  (`rtk::waffle`) and activity feeds (`rtk::activityfeed`); progress bars in steps (`rtk::progressbar -segments`).
+- **Ribbon**: live preview in galleries, color swatches on buttons, titled contextual tab sets, saving and restoring
+  what the user changed (`layout`), a customize dialog (`rtk::ribboncustomize`), and a floating mini toolbar near the
+  selection (`rtk::minitoolbar`).
+- **Several monitors**: drop-down lists, menus, completion lists, tooltips and dialogs stay on the monitor they belong
+  to (`rtk::monitorarea`).
 
 ## New in 0.3.1
 
@@ -46,15 +59,15 @@ Get the files from the [Releases](https://github.com/hanulso78/tkribbon-release/
 
 | File | What it is |
 |---|---|
-| `tclkit-tkribbon-0.3.1-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
-| `tclkit-tkribbon-0.3.1-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
-| `tkribbon-0.3.1-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
-| `tkribbon-0.3.1-linux-x86_64.tar.gz` | The same for Linux |
-| `tkribbon-0.3.1-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
-| `tkribbon-0.3.1-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
-| `tkribbon-0.3.1-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
+| `tclkit-tkribbon-0.4.0-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
+| `tclkit-tkribbon-0.4.0-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
+| `tkribbon-0.4.0-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
+| `tkribbon-0.4.0-linux-x86_64.tar.gz` | The same for Linux |
+| `tkribbon-0.4.0-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
+| `tkribbon-0.4.0-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
+| `tkribbon-0.4.0-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
 
-A tclkit runs a script (`tclkit-tkribbon-0.3.1-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
+A tclkit runs a script (`tclkit-tkribbon-0.4.0-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
 wrapped into it as with any tclkit to make a single-file program. On Linux, the 8.5 and 8.6 kits load Tk with
 `package require Tk`.
 
@@ -64,7 +77,7 @@ Each platform has the same two programs, which need nothing installed, not even 
 
 - **tkribbon-demo**: one window with a ribbon, docking panes, a code editor, widgets, a data grid with 20,000 rows,
   charts, a setup wizard, and every example in tabs.
-- **tkribbon-examples**: the examples launcher, with 109 small programs, one per widget or topic, grouped by topic
+- **tkribbon-examples**: the examples launcher, with 111 small programs, one per widget or topic, grouped by topic
   with a filter box. Double-click one to run it in its own window.
 
 | File | Notes |
@@ -100,7 +113,7 @@ cd tkribbon-demo-linux-x86_64
 
 | Package | What it adds |
 |---|---|
-| `tkribbon` | Ribbon (tabs, groups, galleries, quick access toolbar, key tips, contextual tabs, backstage), drawn title bar and frameless windows, docking panes (tabify, split, float, auto-hide), dockable toolbars, menu bar and drawn menus, themes with DPI scaling, and widgets: buttons, line and masked edits, auto-completion, date and time edits, sliders, dials, ratings, color and font pickers, tree list, data grid, property grid, pivot table, spreadsheet, calendar scheduler, Gantt timeline, Kanban board, node editor, diagram editor, photo editor, hex editor, rich text editor, Markdown viewer, terminal, chat view, map view, QR codes and bar codes, web view (WebView2 on Windows), task, input and progress dialogs, notification area (tray) icons, drag and drop, JSON and XML, saving and restoring the window arrangement; for dashboards: gauges, progress and activity rings, sparklines, key figure tiles, bullet and funnel charts, a date range picker, avatars, a page bar, and data grid cells drawn as bars, sparklines, check boxes, badges and stars |
+| `tkribbon` | Ribbon (tabs, groups, galleries, quick access toolbar, key tips, contextual tabs, backstage, live preview, customize dialog, mini toolbar), drawn title bar and frameless windows, docking panes (tabify, split, float, auto-hide), dockable toolbars, menu bar and drawn menus, themes with DPI scaling, and widgets: buttons, line and masked edits, auto-completion, date and time edits, sliders, dials, ratings, color and font pickers, tree list, data grid, property grid, pivot table, spreadsheet, calendar scheduler, Gantt timeline, Kanban board, node editor, diagram editor, photo editor, hex editor, rich text editor, Markdown viewer, terminal, chat view, map view, QR codes and bar codes, web view (WebView2 on Windows), task, input and progress dialogs, notification area (tray) icons, drag and drop, JSON and XML, saving and restoring the window arrangement; for dashboards: gauges, progress and activity rings, sparklines, key figure tiles, bullet and funnel charts, a date range picker, avatars, a page bar, calendar heat maps, bar lists, category bars, Sankey diagrams, status trackers, waffle charts, activity feeds, and data grid cells drawn as bars, sparklines, check boxes, badges and stars |
 | `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline and autocomplete |
 | `tkgraph` | Graphs and charts: lines, bars, pie, heatmap, polar, 3D surfaces, figures with several plots, export |
 | `tkhtmlview` | HTML/CSS viewer: flex, grid, CSS variables, gradients, history, find, zoom, forms |
@@ -114,7 +127,7 @@ that matches the running Tcl:
 |---|---|---|
 | Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll` |
 | Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so` |
-| Tclkits | `tclkit-tkribbon-0.3.1-tcl8.5.19-...`, `tclkit-tkribbon-0.3.1-tcl8.6.18-...` | `tclkit-tkribbon-0.3.1-tcl9.0.4-...` |
+| Tclkits | `tclkit-tkribbon-0.4.0-tcl8.5.19-...`, `tclkit-tkribbon-0.4.0-tcl8.6.18-...` | `tclkit-tkribbon-0.4.0-tcl9.0.4-...` |
 | Python wheels | Used when tkinter runs on Tk 8.6 | Used when tkinter runs on Tk 9 |
 
 The libraries use the stubs interfaces, so the 8.x build loads in any Tcl/Tk from 8.5 on and the 9.x build in any
@@ -222,6 +235,10 @@ On Windows in the darkgray theme.
 | Date range picker (`rtk::daterange`)<br><img src="screenshots/widgets/daterange.png" alt="daterange" width="400"> | Activity rings (`rtk::activityrings`)<br><img src="screenshots/widgets/activityrings.png" alt="activityrings" width="400"> |
 | Sparklines (`rtk::sparkline`)<br><img src="screenshots/widgets/sparkline.png" alt="sparkline" width="400"> | Progress rings (`rtk::progressring`)<br><img src="screenshots/widgets/progressring.png" alt="progressring" width="400"> |
 | Avatars (`rtk::avatar`)<br><img src="screenshots/widgets/avatar.png" alt="avatar" width="400"> | Page bars (`rtk::pagination`)<br><img src="screenshots/widgets/pagination.png" alt="pagination" width="400"> |
+| Calendar heat map (`rtk::calheatmap`)<br><img src="screenshots/widgets/calheatmap.png" alt="calheatmap" width="400"> | Sankey diagram (`rtk::sankey`)<br><img src="screenshots/widgets/sankey.png" alt="sankey" width="400"> |
+| Bar list (`rtk::barlist`)<br><img src="screenshots/widgets/barlist.png" alt="barlist" width="400"> | Activity feed (`rtk::activityfeed`)<br><img src="screenshots/widgets/activityfeed.png" alt="activityfeed" width="400"> |
+| Status tracker (`rtk::tracker`)<br><img src="screenshots/widgets/tracker.png" alt="tracker" width="400"> | Category bar (`rtk::categorybar`)<br><img src="screenshots/widgets/categorybar.png" alt="categorybar" width="400"> |
+| Waffle chart (`rtk::waffle`)<br><img src="screenshots/widgets/waffle.png" alt="waffle" width="400"> | |
 
 ## Feedback
 
