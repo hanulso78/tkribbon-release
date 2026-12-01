@@ -28,6 +28,8 @@ through the [tkribbon group](https://groups.google.com/g/tkribbon).
   selection (`rtk::minitoolbar`).
 - **Several monitors**: drop-down lists, menus, completion lists, tooltips and dialogs stay on the monitor they belong
   to (`rtk::monitorarea`).
+- **Inline hints in the code editor**: parameter names and other short texts drawn inside a line, before a
+  character, without being part of the document (`inlayset`).
 
 ## New in 0.3.1
 
@@ -116,7 +118,7 @@ cd tkribbon-demo-linux-x86_64
 | Package | What it adds |
 |---|---|
 | `tkribbon` | Ribbon (tabs, groups, galleries, quick access toolbar, key tips, contextual tabs, backstage, live preview, customize dialog, mini toolbar), drawn title bar and frameless windows, docking panes (tabify, split, float, auto-hide), dockable toolbars, menu bar and drawn menus, themes with DPI scaling, and widgets: buttons, line and masked edits, auto-completion, date and time edits, sliders, dials, ratings, color and font pickers, tree list, data grid, property grid, pivot table, spreadsheet, calendar scheduler, Gantt timeline, Kanban board, node editor, diagram editor, photo editor, hex editor, rich text editor, Markdown viewer, terminal, chat view, map view, QR codes and bar codes, web view (WebView2 on Windows), task, input and progress dialogs, notification area (tray) icons, drag and drop, JSON and XML, saving and restoring the window arrangement; for dashboards: gauges, progress and activity rings, sparklines, key figure tiles, bullet and funnel charts, a date range picker, avatars, a page bar, calendar heat maps, bar lists, category bars, Sankey diagrams, status trackers, waffle charts, activity feeds, and data grid cells drawn as bars, sparklines, check boxes, badges and stars |
-| `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline and autocomplete |
+| `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline, autocomplete and inline hints |
 | `tkgraph` | Graphs and charts: lines, bars, pie, heatmap, polar, 3D surfaces, figures with several plots, export |
 | `tkhtmlview` | HTML/CSS viewer: flex, grid, CSS variables, gradients, history, find, zoom, forms |
 
