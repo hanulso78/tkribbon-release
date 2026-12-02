@@ -18,6 +18,15 @@ Refunds: if tkribbon does not work for you, you can get a refund within 30 days 
 Online purchase is being set up; until then, or if you are not sure which license applies to you, contact the author
 through the [tkribbon group](https://groups.google.com/g/tkribbon).
 
+## New in 0.4.1
+
+- **Change marks in the code editor**: the lines added, modified and deleted since the file was loaded or saved,
+  as bars in the gutter, with a list of the changes and a revert of each (`changebase`, `changelist`,
+  `changerevert`).
+- **Sticky scroll**: the first lines of the blocks you are inside (a proc, a class, a loop) stay at the top of the
+  editor while you scroll (`::rtk::sci::stickyscroll`).
+- Fix: copying from a document with Windows line ends no longer gives an empty line after every line elsewhere.
+
 ## New in 0.4.0
 
 - **Seven dashboard widgets**: calendar heat maps (`rtk::calheatmap`), bar lists (`rtk::barlist`), category bars
@@ -63,15 +72,15 @@ Get the files from the [Releases](https://github.com/hanulso78/tkribbon-release/
 
 | File | What it is |
 |---|---|
-| `tclkit-tkribbon-0.4.0-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
-| `tclkit-tkribbon-0.4.0-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
-| `tkribbon-0.4.0-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
-| `tkribbon-0.4.0-linux-x86_64.tar.gz` | The same for Linux |
-| `tkribbon-0.4.0-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
-| `tkribbon-0.4.0-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
-| `tkribbon-0.4.0-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
+| `tclkit-tkribbon-0.4.1-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
+| `tclkit-tkribbon-0.4.1-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
+| `tkribbon-0.4.1-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
+| `tkribbon-0.4.1-linux-x86_64.tar.gz` | The same for Linux |
+| `tkribbon-0.4.1-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
+| `tkribbon-0.4.1-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
+| `tkribbon-0.4.1-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
 
-A tclkit runs a script (`tclkit-tkribbon-0.4.0-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
+A tclkit runs a script (`tclkit-tkribbon-0.4.1-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
 wrapped into it as with any tclkit to make a single-file program. On Linux, the 8.5 and 8.6 kits load Tk with
 `package require Tk`.
 
@@ -118,7 +127,7 @@ cd tkribbon-demo-linux-x86_64
 | Package | What it adds |
 |---|---|
 | `tkribbon` | Ribbon (tabs, groups, galleries, quick access toolbar, key tips, contextual tabs, backstage, live preview, customize dialog, mini toolbar), drawn title bar and frameless windows, docking panes (tabify, split, float, auto-hide), dockable toolbars, menu bar and drawn menus, themes with DPI scaling, and widgets: buttons, line and masked edits, auto-completion, date and time edits, sliders, dials, ratings, color and font pickers, tree list, data grid, property grid, pivot table, spreadsheet, calendar scheduler, Gantt timeline, Kanban board, node editor, diagram editor, photo editor, hex editor, rich text editor, Markdown viewer, terminal, chat view, map view, QR codes and bar codes, web view (WebView2 on Windows), task, input and progress dialogs, notification area (tray) icons, drag and drop, JSON and XML, saving and restoring the window arrangement; for dashboards: gauges, progress and activity rings, sparklines, key figure tiles, bullet and funnel charts, a date range picker, avatars, a page bar, calendar heat maps, bar lists, category bars, Sankey diagrams, status trackers, waffle charts, activity feeds, and data grid cells drawn as bars, sparklines, check boxes, badges and stars |
-| `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline, autocomplete and inline hints |
+| `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline, autocomplete, inline hints, sticky scroll and change marks |
 | `tkgraph` | Graphs and charts: lines, bars, pie, heatmap, polar, 3D surfaces, figures with several plots, export |
 | `tkhtmlview` | HTML/CSS viewer: flex, grid, CSS variables, gradients, history, find, zoom, forms |
 
@@ -131,7 +140,7 @@ that matches the running Tcl:
 |---|---|---|
 | Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll` |
 | Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so` |
-| Tclkits | `tclkit-tkribbon-0.4.0-tcl8.5.19-...`, `tclkit-tkribbon-0.4.0-tcl8.6.18-...` | `tclkit-tkribbon-0.4.0-tcl9.0.4-...` |
+| Tclkits | `tclkit-tkribbon-0.4.1-tcl8.5.19-...`, `tclkit-tkribbon-0.4.1-tcl8.6.18-...` | `tclkit-tkribbon-0.4.1-tcl9.0.4-...` |
 | Python wheels | Used when tkinter runs on Tk 8.6 | Used when tkinter runs on Tk 9 |
 
 The libraries use the stubs interfaces, so the 8.x build loads in any Tcl/Tk from 8.5 on and the 9.x build in any
