@@ -18,6 +18,16 @@ Refunds: if tkribbon does not work for you, you can get a refund within 30 days 
 Online purchase is being set up; until then, or if you are not sure which license applies to you, contact the author
 through the [tkribbon group](https://groups.google.com/g/tkribbon).
 
+## New in 0.5.0
+
+- **A new package, `tkcanvas2d`**: `rtk::canvas2d`, a canvas with the commands of the Tk canvas that draws with
+  antialiasing (Direct2D on Windows, Cairo on Linux): transparency, gradients, rounded rectangles, soft shadows and
+  glows, a view that zooms and pans without changing the coordinates, and thousands of items moving at 60 frames
+  a second.
+- Arcs, SVG paths, windows and editable text as in the Tk canvas; items turned and scaled on their own, clipped to a
+  rectangle, and highlighted under the pointer (`-activefill`); smooth animations (`animate`); minimaps that follow
+  another canvas (`-source`); export to PNG, SVG and PDF.
+
 ## New in 0.4.1
 
 - **Change marks in the code editor**: the lines added, modified and deleted since the file was loaded or saved,
@@ -72,15 +82,15 @@ Get the files from the [Releases](https://github.com/hanulso78/tkribbon-release/
 
 | File | What it is |
 |---|---|
-| `tclkit-tkribbon-0.4.1-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
-| `tclkit-tkribbon-0.4.1-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
-| `tkribbon-0.4.1-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
-| `tkribbon-0.4.1-linux-x86_64.tar.gz` | The same for Linux |
-| `tkribbon-0.4.1-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
-| `tkribbon-0.4.1-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
-| `tkribbon-0.4.1-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
+| `tclkit-tkribbon-0.5.0-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
+| `tclkit-tkribbon-0.5.0-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
+| `tkribbon-0.5.0-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
+| `tkribbon-0.5.0-linux-x86_64.tar.gz` | The same for Linux |
+| `tkribbon-0.5.0-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
+| `tkribbon-0.5.0-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
+| `tkribbon-0.5.0-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
 
-A tclkit runs a script (`tclkit-tkribbon-0.4.1-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
+A tclkit runs a script (`tclkit-tkribbon-0.5.0-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
 wrapped into it as with any tclkit to make a single-file program. On Linux, the 8.5 and 8.6 kits load Tk with
 `package require Tk`.
 
@@ -90,7 +100,7 @@ Each platform has the same two programs, which need nothing installed, not even 
 
 - **tkribbon-demo**: one window with a ribbon, docking panes, a code editor, widgets, a data grid with 20,000 rows,
   charts, a setup wizard, and every example in tabs.
-- **tkribbon-examples**: the examples launcher, with 111 small programs, one per widget or topic, grouped by topic
+- **tkribbon-examples**: the examples launcher, with 112 small programs, one per widget or topic, grouped by topic
   with a filter box. Double-click one to run it in its own window.
 
 | File | Notes |
@@ -117,7 +127,7 @@ cd tkribbon-demo-linux-x86_64
 
 - Built and tested on AlmaLinux 8; it should run on any x86-64 distribution with glibc 2.28 or newer (RHEL/Rocky 8+,
   Fedora, Debian 10+, Ubuntu 20.04+, and so on). Only the usual desktop libraries are needed: X11, Xft, fontconfig
-  and freetype.
+  and freetype; `rtk::canvas2d` also uses Cairo and Pango, which every desktop has.
 - It runs on X11 desktops and on Wayland desktops through XWayland.
 - On the first start a demo program unpacks its files into `~/.cache/tkribbon-demo` (or `tkribbon-examples`). To
   remove them, delete those folders and `~/.config/tkribbon`.
@@ -130,6 +140,7 @@ cd tkribbon-demo-linux-x86_64
 | `tkscintilla` | Scintilla code editor with ruler, minimap, find bar, diff view, code outline, autocomplete, inline hints, sticky scroll and change marks |
 | `tkgraph` | Graphs and charts: lines, bars, pie, heatmap, polar, 3D surfaces, figures with several plots, export |
 | `tkhtmlview` | HTML/CSS viewer: flex, grid, CSS variables, gradients, history, find, zoom, forms |
+| `tkcanvas2d` | Antialiased canvas with the Tk canvas commands: alpha, gradients, shadows and glows, zoom and pan, per-item rotation, clipping, animations, minimaps, PNG, SVG and PDF export |
 
 ### Tcl/Tk versions
 
@@ -138,9 +149,9 @@ that matches the running Tcl:
 
 | | Tcl/Tk 8.5 and 8.6 | Tcl/Tk 9.0 |
 |---|---|---|
-| Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll` |
-| Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so` |
-| Tclkits | `tclkit-tkribbon-0.4.1-tcl8.5.19-...`, `tclkit-tkribbon-0.4.1-tcl8.6.18-...` | `tclkit-tkribbon-0.4.1-tcl9.0.4-...` |
+| Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll`, `tkcanvas2d.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll`, `tcl9tkcanvas2d.dll` |
+| Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so`, `tkcanvas2d.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so`, `tcl9tkcanvas2d.so` |
+| Tclkits | `tclkit-tkribbon-0.5.0-tcl8.5.19-...`, `tclkit-tkribbon-0.5.0-tcl8.6.18-...` | `tclkit-tkribbon-0.5.0-tcl9.0.4-...` |
 | Python wheels | Used when tkinter runs on Tk 8.6 | Used when tkinter runs on Tk 9 |
 
 The libraries use the stubs interfaces, so the 8.x build loads in any Tcl/Tk from 8.5 on and the 9.x build in any
