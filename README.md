@@ -18,6 +18,8 @@ Refunds: if tkribbon does not work for you, you can get a refund within 30 days 
 Buy a license at <https://shop.tcltk.co.kr/tkribbon/#pricing> (orders are handled by Paddle.com). If you are not sure
 which license applies to you, ask in the [tkribbon group](https://groups.google.com/g/tkribbon).
 
+The full terms are in the [license agreement](LICENSE.md).
+
 ## New in 0.5.1
 
 - **Docking panes**: panes that cannot float (`-floatable 0`) or dock only on some sides (`-allowedsides`); Esc
