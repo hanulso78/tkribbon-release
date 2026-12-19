@@ -13,7 +13,7 @@ and individuals who make commercial products with it, need a paid license: **$19
 the developers of one company** (one legal entity). Both licenses have no time limit and include one year of updates,
 and there is no fee for the copies of the applications you make with them.
 
-Refunds: if tkribbon does not work for you, you can get a refund within 30 days of purchase.
+Refunds: you can get a full refund, for any reason, within 30 days of purchase.
 
 Buy a license at <https://shop.tcltk.co.kr/tkribbon/#pricing> (orders are handled by Paddle.com). If you are not sure
 which license applies to you, ask in the [tkribbon group](https://groups.google.com/g/tkribbon).
