@@ -19,6 +19,7 @@ Buy a license at <https://shop.tcltk.co.kr/tkribbon/#pricing> (orders are handle
 which license applies to you, ask in the [tkribbon group](https://groups.google.com/g/tkribbon).
 
 The full terms are in the [license agreement](LICENSE.md).
+The licenses of the third-party code in tkribbon are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 ## New in 0.5.1
 
