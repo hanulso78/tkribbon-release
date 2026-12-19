@@ -21,6 +21,22 @@ which license applies to you, ask in the [tkribbon group](https://groups.google.
 The full terms are in the [license agreement](LICENSE.md).
 The licenses of the third-party code in tkribbon are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
+## New in 0.6.0
+
+- **A new package, `tkpdfview`**: `rtk::pdfview`, a PDF viewer drawn by PDFium (the PDF engine of Chrome): the
+  pages one under the other, zoom and fits, rotation, text search with marked matches, text selection and copying,
+  links, the outline, thumbnails, password-protected files and printing; `rtk::pdf` reads the text, pages and
+  outline of documents without showing them. PDFium (`pdfium.dll`, `libpdfium.so`) comes in the library archives,
+  the wheels and the demo programs; the tclkits do not include tkpdfview.
+- **Printing**: `rtk::printer`, `rtk::printdoc` and `rtk::printpreview` lay out text, tables, pictures and drawings
+  on pages, print them (Windows printer drivers, or `lp` on Linux), save them as PDF and show a preview.
+- **Keyboard shortcuts** the user can change (`rtk::shortcut`), shown in menus, ribbon tooltips and the command
+  palette; **settings** with defaults and a settings window (`rtk::preferences`); data grids, pivot tables and tree
+  lists **exported** to CSV and Excel files (`rtk::export`).
+- **High contrast**: the `highcontrast` theme, and the widgets follow the system's high contrast colors.
+- **Languages**: the text the widgets show themselves in Korean, Japanese, Chinese (Simplified), German, French and
+  Spanish (`rtk::locale`, `rtk::tr`).
+
 ## New in 0.5.1
 
 - **Docking panes**: panes that cannot float (`-floatable 0`) or dock only on some sides (`-allowedsides`); Esc
@@ -98,15 +114,15 @@ Get the files from the [Releases](https://github.com/hanulso78/tkribbon-release/
 
 | File | What it is |
 |---|---|
-| `tclkit-tkribbon-0.5.1-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
-| `tclkit-tkribbon-0.5.1-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
-| `tkribbon-0.5.1-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
-| `tkribbon-0.5.1-linux-x86_64.tar.gz` | The same for Linux |
-| `tkribbon-0.5.1-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
-| `tkribbon-0.5.1-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
-| `tkribbon-0.5.1-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
+| `tclkit-tkribbon-0.6.0-tcl<version>-win-amd64.exe` | A Tcl/Tk 8.5.19, 8.6.18 or 9.0.4 runtime with tkribbon inside, Windows 64-bit |
+| `tclkit-tkribbon-0.6.0-tcl<version>-linux-x86_64.tar.gz` | The same for Linux x86-64 |
+| `tkribbon-0.6.0-win-amd64.zip` | The libraries for your own Tcl/Tk on Windows: a `tkribbon/` folder to put on `auto_path` |
+| `tkribbon-0.6.0-linux-x86_64.tar.gz` | The same for Linux |
+| `tkribbon-0.6.0-py3-none-win_amd64.whl` | The library for Python's tkinter on Windows (Python 3.8 or newer): `pip install <file>` |
+| `tkribbon-0.6.0-py3-none-manylinux_2_28_x86_64.whl` | The same for Linux |
+| `tkribbon-0.6.0-docs.zip` | The manuals (Tcl and Python, one page per command or class, with pictures) and the example programs |
 
-A tclkit runs a script (`tclkit-tkribbon-0.5.1-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
+A tclkit runs a script (`tclkit-tkribbon-0.6.0-tcl9.0.4-win-amd64.exe myapp.tcl`), and an application can be
 wrapped into it as with any tclkit to make a single-file program. On Linux, the 8.5 and 8.6 kits load Tk with
 `package require Tk`.
 
@@ -116,7 +132,7 @@ Each platform has the same two programs, which need nothing installed, not even 
 
 - **tkribbon-demo**: one window with a ribbon, docking panes, a code editor, widgets, a data grid with 20,000 rows,
   charts, a setup wizard, and every example in tabs.
-- **tkribbon-examples**: the examples launcher, with 112 small programs, one per widget or topic, grouped by topic
+- **tkribbon-examples**: the examples launcher, with 115 small programs, one per widget or topic, grouped by topic
   with a filter box. Double-click one to run it in its own window.
 
 | File | Notes |
@@ -157,6 +173,7 @@ cd tkribbon-demo-linux-x86_64
 | `tkgraph` | Graphs and charts: lines, bars, pie, heatmap, polar, 3D surfaces, figures with several plots, export |
 | `tkhtmlview` | HTML/CSS viewer: flex, grid, CSS variables, gradients, history, find, zoom, forms |
 | `tkcanvas2d` | Antialiased canvas with the Tk canvas commands: alpha, gradients, shadows and glows, zoom and pan, per-item rotation, clipping, animations, minimaps, PNG, SVG and PDF export |
+| `tkpdfview` | PDF viewer (PDFium): zoom and fits, rotation, search with marked matches, text selection, links, outline, thumbnails, printing |
 
 ### Tcl/Tk versions
 
@@ -165,9 +182,9 @@ that matches the running Tcl:
 
 | | Tcl/Tk 8.5 and 8.6 | Tcl/Tk 9.0 |
 |---|---|---|
-| Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll`, `tkcanvas2d.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll`, `tcl9tkcanvas2d.dll` |
-| Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so`, `tkcanvas2d.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so`, `tcl9tkcanvas2d.so` |
-| Tclkits | `tclkit-tkribbon-0.5.1-tcl8.5.19-...`, `tclkit-tkribbon-0.5.1-tcl8.6.18-...` | `tclkit-tkribbon-0.5.1-tcl9.0.4-...` |
+| Windows | `tkribbon.dll`, `tkscintilla.dll`, `tkgraph.dll`, `tkhtmlview.dll`, `tkcanvas2d.dll`, `tkpdfview.dll` | `tcl9tkribbon.dll`, `tcl9tkscintilla.dll`, `tcl9tkgraph.dll`, `tcl9tkhtmlview.dll`, `tcl9tkcanvas2d.dll`, `tcl9tkpdfview.dll` |
+| Linux | `tkribbon.so`, `tkscintilla.so`, `tkgraph.so`, `tkhtmlview.so`, `tkcanvas2d.so`, `tkpdfview.so` | `tcl9tkribbon.so`, `tcl9tkscintilla.so`, `tcl9tkgraph.so`, `tcl9tkhtmlview.so`, `tcl9tkcanvas2d.so`, `tcl9tkpdfview.so` |
+| Tclkits | `tclkit-tkribbon-0.6.0-tcl8.5.19-...`, `tclkit-tkribbon-0.6.0-tcl8.6.18-...` | `tclkit-tkribbon-0.6.0-tcl9.0.4-...` |
 | Python wheels | Used when tkinter runs on Tk 8.6 | Used when tkinter runs on Tk 9 |
 
 The libraries use the stubs interfaces, so the 8.x build loads in any Tcl/Tk from 8.5 on and the 9.x build in any

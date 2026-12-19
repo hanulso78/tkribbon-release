@@ -8,7 +8,7 @@ the Software you accept this agreement. If you do not accept it, do not use the 
 
 ## 1. Definitions
 
-- **Software**: the tkribbon packages (tkribbon, tkscintilla, tkgraph, tkhtmlview and tkcanvas2d), in source or
+- **Software**: the tkribbon packages (tkribbon, tkscintilla, tkgraph, tkhtmlview, tkcanvas2d and tkpdfview), in source or
   binary form, the Tcl/Tk runtimes with those packages inside ("tclkits"), the Python packages, the documentation,
   the examples and the demo programs, as published by Licensor, including updates.
 - **Runtime Files**: the parts of the Software that an Application needs in order to run: the shared libraries,
